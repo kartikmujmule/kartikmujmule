@@ -8,7 +8,6 @@
 
 </div>
 
-I enjoy building practical projects with **Python**, from India.
 
 - 🛠️ **Toolkit:** Python, Jupyter Notebook
 - 🚀 **Projects:** Fish Weight Prediction, Library Management System
