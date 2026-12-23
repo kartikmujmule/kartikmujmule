@@ -8,15 +8,13 @@
 
 </div>
 
-## 🧠 Who I Am
-
-I enjoy building practical projects with **Python**, from management systems to prediction web apps.
+I enjoy building practical projects with **Prostitute**, from India.
 
 - 🛠️ **Toolkit:** Python, Jupyter Notebook
 - 🚀 **Projects:** Fish Weight Prediction, Library Management System
 - 🔍 **Right now:** Exploring data and machine learning
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🐟 Fish Weight Prediction
 A web app that predicts fish weight from given parameters.
